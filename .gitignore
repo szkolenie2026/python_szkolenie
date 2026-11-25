@@ -2,5 +2,5 @@ nie_sychronizuj/
 venv/
 __pycache__/
 *.pyc
-
+.env
 
