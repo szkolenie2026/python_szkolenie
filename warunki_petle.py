@@ -26,7 +26,7 @@ if kolor == "czerwpony":
         print ("kupię")
     else:
         print("nie kupie")
-        
+          
 print("*" * 60)
 kolor = "zielony"
 cena = 90000
